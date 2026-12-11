@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@theme {
+  --color-sea: #0b2233; --color-teal: #1f6f7a; --color-saffron: #f2a33a;
+  --color-storm: #d64545; --color-foam: #eaf2f3; --color-mist: #c9d9dc;
+  --font-display: "Sora", sans-serif; --font-sans: "IBM Plex Sans", sans-serif;
+}
+body { background: var(--color-foam); color: var(--color-sea); font-family: var(--font-sans); }
+h1,h2,h3 { font-family: var(--font-display); }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--color-saffron); outline-offset: 2px; }
+.leaflet-container { height: 100%; width: 100%; border-radius: 12px; }

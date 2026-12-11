@@ -1,0 +1,34 @@
+# Node dependencies
+node_modules/
+**/node_modules/
+
+# Python environments
+venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Dataset - do not upload
+vayu-drishti-backend/ml-service/datasets/
+
+# Training reports
+vayu-drishti-backend/ml-service/reports/
+
+# Keep only the primary trained model
+vayu-drishti-backend/ml-service/trained_models/*.pth
+!vayu-drishti-backend/ml-service/trained_models/cyclone_resnet18_finetuned.pth
+
+# Uploaded images and prediction history
+vayu-drishti-backend/server/uploads/
+vayu-drishti-backend/server/data/predictions.json
+
+# Build files
+dist/
+**/dist/
+.vite/
